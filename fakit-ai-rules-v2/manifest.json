@@ -1,0 +1,47 @@
+{
+  "name": "fakit-ai-rules-v2-cursor-claude-codex",
+  "version": "2.0.0",
+  "generated_at": "2026-04-29T07:29:48.065415Z",
+  "target_stack": [
+    "Vue 3",
+    "ASP.NET 8",
+    "Vite",
+    "Bootstrap 5",
+    "Oracle",
+    "DBFunc/SqlHelper"
+  ],
+  "entrypoints": [
+    "AI_RULES.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    ".cursor/rules/*.mdc"
+  ],
+  "groups": {
+    "general": 14,
+    "rental": 7,
+    "cursor_mdc": 21
+  },
+  "cursor_rules": [
+    ".cursor/rules/general-00-project-context.mdc",
+    ".cursor/rules/general-01-rule-authoring.mdc",
+    ".cursor/rules/general-10-vue3-vite-style.mdc",
+    ".cursor/rules/general-11-bootstrap-enterprise-ui.mdc",
+    ".cursor/rules/general-12-frontend-api-client.mdc",
+    ".cursor/rules/general-13-table-pagination.mdc",
+    ".cursor/rules/general-14-modal-form-workflow.mdc",
+    ".cursor/rules/general-20-aspnet8-controller-api.mdc",
+    ".cursor/rules/general-21-api-response-contract.mdc",
+    ".cursor/rules/general-22-service-dto-validation.mdc",
+    ".cursor/rules/general-23-error-logging.mdc",
+    ".cursor/rules/general-30-oracle-dbfunc-sql.mdc",
+    ".cursor/rules/general-40-security-audit.mdc",
+    ".cursor/rules/general-50-change-plan-output.mdc",
+    ".cursor/rules/rental-00-domain-context.mdc",
+    ".cursor/rules/rental-10-doc-number-confirm-restore.mdc",
+    ".cursor/rules/rental-20-inventory-snap-close.mdc",
+    ".cursor/rules/rental-30-preselect-workflow.mdc",
+    ".cursor/rules/rental-40-contract-stage-locks.mdc",
+    ".cursor/rules/rental-50-lot-sorting-pricing.mdc",
+    ".cursor/rules/rental-60-reports-excel-export.mdc"
+  ]
+}
